@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 46152996911
+# Current verified generation: 46194999176
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-46152996911"
+  - name: "🇯🇵 日本VPN-46194999176"
     type: vless
-    server: cite-rarely-marina-rehabilitation.trycloudflare.com
+    server: terrorist-museums-context-strengthen.trycloudflare.com
     port: 443
-    uuid: ede34ab9-753f-4a18-b5fa-3833bf2d6e2a
+    uuid: 7348bc16-46e6-4ae6-8bf7-77eff2ab4f8b
     network: ws
     tls: true
     udp: true
-    servername: cite-rarely-marina-rehabilitation.trycloudflare.com
+    servername: terrorist-museums-context-strengthen.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: cite-rarely-marina-rehabilitation.trycloudflare.com
+        Host: terrorist-museums-context-strengthen.trycloudflare.com
