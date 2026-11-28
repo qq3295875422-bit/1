@@ -1,8 +1,13 @@
 {
-  "ready": false,
-  "status": "starting",
-  "stage": "verify-public-path",
+  "ready": true,
+  "status": "ready",
+  "stage": "ready",
+  "subscription_url": "https://terrorist-museums-context-strengthen.trycloudflare.com/sub.yaml",
+  "verified_country": "JP",
+  "verified_exit_ip": "219.100.37.246",
+  "vpn_gate_server_ip": "219.100.37.214",
+  "started_at": "2026-11-28T22:09:20Z",
+  "approx_expires_at": "2026-11-29T03:34:20Z",
   "run_id": "46194999176",
-  "updated_at": "2026-11-28T22:08:58.029516Z",
-  "message": "End-to-end verifying imported public VLESS path exits JP"
+  "transport": "VLESS+WebSocket+TLS"
 }
