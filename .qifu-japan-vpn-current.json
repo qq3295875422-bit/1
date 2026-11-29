@@ -1,8 +1,8 @@
 {
   "ready": false,
   "status": "starting",
-  "stage": "fix-dns",
+  "stage": "start-public-relay",
   "run_id": "46296516501",
-  "updated_at": "2026-11-29T18:40:34.867845Z",
-  "message": "JP exit verified; switching runner to public DNS"
+  "updated_at": "2026-11-29T18:40:40.758332Z",
+  "message": "Starting VLESS WebSocket and Cloudflare Quick Tunnel"
 }
