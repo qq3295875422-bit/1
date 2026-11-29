@@ -1,7 +1,8 @@
 {
   "ready": false,
   "status": "starting",
-  "stage": "probe-tun",
+  "stage": "install-runtime",
   "run_id": "46237079709",
-  "message": "TUN verified; starting Japan VPN build"
+  "updated_at": "2026-11-29T07:14:47.116283Z",
+  "message": "Installing runtime"
 }
