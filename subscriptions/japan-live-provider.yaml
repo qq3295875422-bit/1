@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 46337606531
+# Current verified generation: 46466277457
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-46337606531"
+  - name: "🇯🇵 日本VPN-46466277457"
     type: vless
-    server: goto-jerusalem-progressive-smilies.trycloudflare.com
+    server: comparing-timely-lit-officially.trycloudflare.com
     port: 443
-    uuid: 528d4474-408e-44fe-9909-38d36e7ff383
+    uuid: fdf580d1-8141-4e1e-a8a1-99c4bc3f9651
     network: ws
     tls: true
     udp: true
-    servername: goto-jerusalem-progressive-smilies.trycloudflare.com
+    servername: comparing-timely-lit-officially.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: goto-jerusalem-progressive-smilies.trycloudflare.com
+        Host: comparing-timely-lit-officially.trycloudflare.com
