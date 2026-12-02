@@ -1,8 +1,7 @@
 {
   "ready": false,
-  "status": "failed",
-  "stage": "start-public-relay",
-  "run_id": "46615578840",
-  "updated_at": "2026-12-01T09:25:02.911980Z",
-  "message": "exit=1; line=125"
+  "status": "starting",
+  "stage": "probe-tun",
+  "run_id": "46836495116",
+  "message": "Checking GitHub runner TUN support"
 }
