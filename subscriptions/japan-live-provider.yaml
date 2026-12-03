@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 46836495116
+# Current verified generation: 47106540283
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-46836495116"
+  - name: "🇯🇵 日本VPN-47106540283"
     type: vless
-    server: night-twisted-stereo-vendors.trycloudflare.com
+    server: farms-prices-innovations-director.trycloudflare.com
     port: 443
-    uuid: 72e4ff23-f975-4dbe-bf96-98b2f13aa26a
+    uuid: 913106a2-0450-4566-8a56-0878487be606
     network: ws
     tls: true
     udp: true
-    servername: night-twisted-stereo-vendors.trycloudflare.com
+    servername: farms-prices-innovations-director.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: night-twisted-stereo-vendors.trycloudflare.com
+        Host: farms-prices-innovations-director.trycloudflare.com
