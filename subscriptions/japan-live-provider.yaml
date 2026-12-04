@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 47106540283
+# Current verified generation: 47403590431
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-47106540283"
+  - name: "🇯🇵 日本VPN-47403590431"
     type: vless
-    server: farms-prices-innovations-director.trycloudflare.com
+    server: peoples-advance-consultancy-hotel.trycloudflare.com
     port: 443
-    uuid: 913106a2-0450-4566-8a56-0878487be606
+    uuid: a8884a77-dbfa-4adf-bfc6-c5b44279941e
     network: ws
     tls: true
     udp: true
-    servername: farms-prices-innovations-director.trycloudflare.com
+    servername: peoples-advance-consultancy-hotel.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: farms-prices-innovations-director.trycloudflare.com
+        Host: peoples-advance-consultancy-hotel.trycloudflare.com
