@@ -1,8 +1,8 @@
 {
   "ready": false,
   "status": "starting",
-  "stage": "start-public-relay",
+  "stage": "wait-public-dns",
   "run_id": "47622494834",
-  "updated_at": "2026-12-06T07:23:23.055362Z",
-  "message": "Starting VLESS WebSocket and Cloudflare Quick Tunnel"
+  "updated_at": "2026-12-06T07:23:33.159334Z",
+  "message": "Waiting for new trycloudflare hostname to resolve globally"
 }
