@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 47575876487
+# Current verified generation: 47622494834
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-47575876487"
+  - name: "🇯🇵 日本VPN-47622494834"
     type: vless
-    server: gate-documentary-brian-prime.trycloudflare.com
+    server: volumes-commonly-independence-doctrine.trycloudflare.com
     port: 443
-    uuid: 0a8065f5-6e60-417a-8376-45a7a78693e4
+    uuid: 0bcb00c4-cb2a-4456-8d56-950100c6164b
     network: ws
     tls: true
     udp: true
-    servername: gate-documentary-brian-prime.trycloudflare.com
+    servername: volumes-commonly-independence-doctrine.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: gate-documentary-brian-prime.trycloudflare.com
+        Host: volumes-commonly-independence-doctrine.trycloudflare.com
