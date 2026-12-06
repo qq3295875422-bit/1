@@ -1,8 +1,8 @@
 {
   "ready": false,
   "status": "starting",
-  "stage": "wait-public-dns",
+  "stage": "verify-public-path",
   "run_id": "47686902086",
-  "updated_at": "2026-12-06T18:43:42.457406Z",
-  "message": "Waiting for new trycloudflare hostname to resolve globally"
+  "updated_at": "2026-12-06T18:43:59.762802Z",
+  "message": "End-to-end verifying imported public VLESS path exits JP"
 }
