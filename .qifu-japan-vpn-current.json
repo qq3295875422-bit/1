@@ -1,13 +1,7 @@
 {
-  "ready": true,
-  "status": "ready",
-  "stage": "ready",
-  "subscription_url": "https://going-carl-incorporate-manuals.trycloudflare.com/sub.yaml",
-  "verified_country": "JP",
-  "verified_exit_ip": "219.100.37.244",
-  "vpn_gate_server_ip": "219.100.37.192",
-  "started_at": "2026-12-06T18:45:00Z",
-  "approx_expires_at": "2026-12-07T00:10:00Z",
-  "run_id": "47686902086",
-  "transport": "VLESS+WebSocket+TLS"
+  "ready": false,
+  "status": "starting",
+  "stage": "probe-tun",
+  "run_id": "47731630880",
+  "message": "Checking GitHub runner TUN support"
 }
