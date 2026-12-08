@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 48004593898
+# Current verified generation: 48170576542
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-48004593898"
+  - name: "🇯🇵 日本VPN-48170576542"
     type: vless
-    server: freelance-generates-piano-rivers.trycloudflare.com
+    server: iron-responsibility-actors-trader.trycloudflare.com
     port: 443
-    uuid: fcadc249-84ef-4cd9-9573-fb13fc9f1efb
+    uuid: c3feaa8d-b617-4cc6-a74d-f6d3ed8a31ca
     network: ws
     tls: true
     udp: true
-    servername: freelance-generates-piano-rivers.trycloudflare.com
+    servername: iron-responsibility-actors-trader.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: freelance-generates-piano-rivers.trycloudflare.com
+        Host: iron-responsibility-actors-trader.trycloudflare.com
