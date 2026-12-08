@@ -1,8 +1,13 @@
 {
-  "ready": false,
-  "status": "starting",
-  "stage": "verify-public-path",
+  "ready": true,
+  "status": "ready",
+  "stage": "ready",
+  "subscription_url": "https://freelance-generates-piano-rivers.trycloudflare.com/sub.yaml",
+  "verified_country": "JP",
+  "verified_exit_ip": "219.100.37.240",
+  "vpn_gate_server_ip": "219.100.37.113",
+  "started_at": "2026-12-08T06:46:16Z",
+  "approx_expires_at": "2026-12-08T12:11:16Z",
   "run_id": "48004593898",
-  "updated_at": "2026-12-08T06:45:59.883422Z",
-  "message": "End-to-end verifying imported public VLESS path exits JP"
+  "transport": "VLESS+WebSocket+TLS"
 }
