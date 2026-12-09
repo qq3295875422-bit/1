@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 48170576542
+# Current verified generation: 48288349514
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-48170576542"
+  - name: "🇯🇵 日本VPN-48288349514"
     type: vless
-    server: iron-responsibility-actors-trader.trycloudflare.com
+    server: persons-pin-reflect-boxed.trycloudflare.com
     port: 443
-    uuid: c3feaa8d-b617-4cc6-a74d-f6d3ed8a31ca
+    uuid: 13148535-0c2c-4766-bcce-4dd0b19bbb0a
     network: ws
     tls: true
     udp: true
-    servername: iron-responsibility-actors-trader.trycloudflare.com
+    servername: persons-pin-reflect-boxed.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: iron-responsibility-actors-trader.trycloudflare.com
+        Host: persons-pin-reflect-boxed.trycloudflare.com
