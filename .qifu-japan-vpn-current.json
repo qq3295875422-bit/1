@@ -1,13 +1,7 @@
 {
-  "ready": true,
-  "status": "ready",
-  "stage": "ready",
-  "subscription_url": "https://persons-pin-reflect-boxed.trycloudflare.com/sub.yaml",
-  "verified_country": "JP",
-  "verified_exit_ip": "219.100.37.238",
-  "vpn_gate_server_ip": "219.100.37.93",
-  "started_at": "2026-12-09T11:10:09Z",
-  "approx_expires_at": "2026-12-09T16:35:09Z",
-  "run_id": "48288349514",
-  "transport": "VLESS+WebSocket+TLS"
+  "ready": false,
+  "status": "starting",
+  "stage": "probe-tun",
+  "run_id": "48481272117",
+  "message": "Checking GitHub runner TUN support"
 }
