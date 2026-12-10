@@ -1,8 +1,8 @@
 {
   "ready": false,
-  "status": "starting",
+  "status": "failed",
   "stage": "start-public-relay",
   "run_id": "48481272117",
-  "updated_at": "2026-12-10T05:40:53.990184Z",
-  "message": "Starting VLESS WebSocket and Cloudflare Quick Tunnel"
+  "updated_at": "2026-12-10T05:43:59.730113Z",
+  "message": "exit=1; line=125"
 }
