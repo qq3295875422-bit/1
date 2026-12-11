@@ -1,8 +1,13 @@
 {
-  "ready": false,
-  "status": "starting",
-  "stage": "verify-public-path",
+  "ready": true,
+  "status": "ready",
+  "stage": "ready",
+  "subscription_url": "https://click-dig-bool-packet.trycloudflare.com/sub.yaml",
+  "verified_country": "JP",
+  "verified_exit_ip": "219.100.37.234",
+  "vpn_gate_server_ip": "219.100.37.25",
+  "started_at": "2026-12-11T03:23:09Z",
+  "approx_expires_at": "2026-12-11T08:48:09Z",
   "run_id": "48705081268",
-  "updated_at": "2026-12-11T03:22:54.857015Z",
-  "message": "End-to-end verifying imported public VLESS path exits JP"
+  "transport": "VLESS+WebSocket+TLS"
 }
