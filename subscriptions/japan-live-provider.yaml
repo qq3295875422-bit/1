@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 48705081268
+# Current verified generation: 48883771687
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-48705081268"
+  - name: "🇯🇵 日本VPN-48883771687"
     type: vless
-    server: click-dig-bool-packet.trycloudflare.com
+    server: knit-agency-ment-guam.trycloudflare.com
     port: 443
-    uuid: 47af8542-06ab-4d67-bd3a-2b1dd85f3930
+    uuid: 5c7ed01e-4903-4e5d-92a4-6819d448da6d
     network: ws
     tls: true
     udp: true
-    servername: click-dig-bool-packet.trycloudflare.com
+    servername: knit-agency-ment-guam.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: click-dig-bool-packet.trycloudflare.com
+        Host: knit-agency-ment-guam.trycloudflare.com
