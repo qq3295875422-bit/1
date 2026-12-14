@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 49074050503
+# Current verified generation: 49408117956
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-49074050503"
+  - name: "🇯🇵 日本VPN-49408117956"
     type: vless
-    server: gained-reprints-encryption-actors.trycloudflare.com
+    server: cultural-urw-produce-office.trycloudflare.com
     port: 443
-    uuid: c4577cfd-0084-4319-8627-0646b1180e90
+    uuid: c1181cef-84ca-4e9d-921b-52ebb8febf87
     network: ws
     tls: true
     udp: true
-    servername: gained-reprints-encryption-actors.trycloudflare.com
+    servername: cultural-urw-produce-office.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: gained-reprints-encryption-actors.trycloudflare.com
+        Host: cultural-urw-produce-office.trycloudflare.com
