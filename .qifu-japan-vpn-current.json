@@ -1,13 +1,7 @@
 {
-  "ready": true,
-  "status": "ready",
-  "stage": "ready",
-  "subscription_url": "https://gained-reprints-encryption-actors.trycloudflare.com/sub.yaml",
-  "verified_country": "JP",
-  "verified_exit_ip": "219.100.37.246",
-  "vpn_gate_server_ip": "219.100.37.217",
-  "started_at": "2026-12-13T05:59:57Z",
-  "approx_expires_at": "2026-12-13T11:24:57Z",
-  "run_id": "49074050503",
-  "transport": "VLESS+WebSocket+TLS"
+  "ready": false,
+  "status": "starting",
+  "stage": "probe-tun",
+  "run_id": "49194293203",
+  "message": "Checking GitHub runner TUN support"
 }
