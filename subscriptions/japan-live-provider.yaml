@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 50043866907
+# Current verified generation: 50184386239
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-50043866907"
+  - name: "🇯🇵 日本VPN-50184386239"
     type: vless
-    server: ion-rolling-aircraft-setup.trycloudflare.com
+    server: bottles-club-please-measuring.trycloudflare.com
     port: 443
-    uuid: feabbc1f-029c-4ccc-92cd-416974a3d698
+    uuid: b8eed456-ef67-45f7-8d03-9057e863904a
     network: ws
     tls: true
     udp: true
-    servername: ion-rolling-aircraft-setup.trycloudflare.com
+    servername: bottles-club-please-measuring.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: ion-rolling-aircraft-setup.trycloudflare.com
+        Host: bottles-club-please-measuring.trycloudflare.com
