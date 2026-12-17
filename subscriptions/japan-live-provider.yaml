@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 49950198020
+# Current verified generation: 50043866907
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-49950198020"
+  - name: "🇯🇵 日本VPN-50043866907"
     type: vless
-    server: whereas-propecia-either-works.trycloudflare.com
+    server: ion-rolling-aircraft-setup.trycloudflare.com
     port: 443
-    uuid: c60c33d0-7d53-4907-80a2-670130a04762
+    uuid: feabbc1f-029c-4ccc-92cd-416974a3d698
     network: ws
     tls: true
     udp: true
-    servername: whereas-propecia-either-works.trycloudflare.com
+    servername: ion-rolling-aircraft-setup.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: whereas-propecia-either-works.trycloudflare.com
+        Host: ion-rolling-aircraft-setup.trycloudflare.com
