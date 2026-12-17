@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 49760930271
+# Current verified generation: 49950198020
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-49760930271"
+  - name: "🇯🇵 日本VPN-49950198020"
     type: vless
-    server: joel-kodak-rural-dealer.trycloudflare.com
+    server: whereas-propecia-either-works.trycloudflare.com
     port: 443
-    uuid: 7eaed268-1e7e-4172-a0b3-89ab6db7dad0
+    uuid: c60c33d0-7d53-4907-80a2-670130a04762
     network: ws
     tls: true
     udp: true
-    servername: joel-kodak-rural-dealer.trycloudflare.com
+    servername: whereas-propecia-either-works.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: joel-kodak-rural-dealer.trycloudflare.com
+        Host: whereas-propecia-either-works.trycloudflare.com
