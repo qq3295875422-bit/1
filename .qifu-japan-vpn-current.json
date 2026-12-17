@@ -1,8 +1,8 @@
 {
   "ready": false,
   "status": "starting",
-  "stage": "install-runtime",
+  "stage": "select-native-tcp443-jp",
   "run_id": "49950198020",
-  "updated_at": "2026-12-17T01:23:48.133602Z",
-  "message": "Installing runtime"
+  "updated_at": "2026-12-17T01:24:11.595066Z",
+  "message": "Selecting native Japan TCP 443 configs"
 }
