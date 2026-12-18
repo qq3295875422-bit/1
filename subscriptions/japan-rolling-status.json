@@ -1,9 +1,9 @@
 {
   "ready": true,
-  "current_run_id": "50184386239",
-  "current_server": "bottles-club-please-measuring.trycloudflare.com",
-  "previous_run_id": null,
-  "previous_server": null,
+  "current_run_id": "50230046491",
+  "current_server": "everyday-defend-verbal-staying.trycloudflare.com",
+  "previous_run_id": "50184386239",
+  "previous_server": "bottles-club-please-measuring.trycloudflare.com",
   "provider_path": "subscriptions/japan-live-provider.yaml",
   "stable_subscription_path": "subscriptions/japan-rolling.yaml"
 }
