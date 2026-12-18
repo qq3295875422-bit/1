@@ -1,7 +1,20 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 50184386239
+# Current verified generation: 50230046491
 # The previous generation is kept as a short overlap fallback.
 proxies:
+  - name: "🇯🇵 日本VPN-50230046491"
+    type: vless
+    server: everyday-defend-verbal-staying.trycloudflare.com
+    port: 443
+    uuid: 8773e415-09ee-468c-99b9-e92468ae02f7
+    network: ws
+    tls: true
+    udp: true
+    servername: everyday-defend-verbal-staying.trycloudflare.com
+    ws-opts:
+      path: /ws
+      headers:
+        Host: everyday-defend-verbal-staying.trycloudflare.com
   - name: "🇯🇵 日本VPN-50184386239"
     type: vless
     server: bottles-club-please-measuring.trycloudflare.com
