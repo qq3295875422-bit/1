@@ -1,8 +1,7 @@
 {
   "ready": false,
-  "status": "failed",
-  "stage": "wait-public-dns",
-  "run_id": "50335042474",
-  "updated_at": "2026-12-18T16:16:56.183810Z",
-  "message": "exit=1; line=163"
+  "status": "starting",
+  "stage": "probe-tun",
+  "run_id": "50411811042",
+  "message": "Checking GitHub runner TUN support"
 }
