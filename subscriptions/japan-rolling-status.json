@@ -1,9 +1,9 @@
 {
   "ready": true,
-  "current_run_id": "50411811042",
-  "current_server": "bacteria-rapid-santa-organic.trycloudflare.com",
-  "previous_run_id": null,
-  "previous_server": null,
+  "current_run_id": "50446269785",
+  "current_server": "england-use-specialized-accessories.trycloudflare.com",
+  "previous_run_id": "50411811042",
+  "previous_server": "bacteria-rapid-santa-organic.trycloudflare.com",
   "provider_path": "subscriptions/japan-live-provider.yaml",
   "stable_subscription_path": "subscriptions/japan-rolling.yaml"
 }
