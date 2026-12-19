@@ -1,7 +1,20 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 50527418682
+# Current verified generation: 50550820792
 # The previous generation is kept as a short overlap fallback.
 proxies:
+  - name: "🇯🇵 日本VPN-50550820792"
+    type: vless
+    server: helen-wiki-languages-belong.trycloudflare.com
+    port: 443
+    uuid: 74e6179f-f497-4f84-9ff0-648b0fc5754e
+    network: ws
+    tls: true
+    udp: true
+    servername: helen-wiki-languages-belong.trycloudflare.com
+    ws-opts:
+      path: /ws
+      headers:
+        Host: helen-wiki-languages-belong.trycloudflare.com
   - name: "🇯🇵 日本VPN-50527418682"
     type: vless
     server: can-setting-journals-transcript.trycloudflare.com
