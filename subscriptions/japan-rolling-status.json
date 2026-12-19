@@ -1,9 +1,9 @@
 {
   "ready": true,
-  "current_run_id": "50527418682",
-  "current_server": "can-setting-journals-transcript.trycloudflare.com",
-  "previous_run_id": null,
-  "previous_server": null,
+  "current_run_id": "50550820792",
+  "current_server": "helen-wiki-languages-belong.trycloudflare.com",
+  "previous_run_id": "50527418682",
+  "previous_server": "can-setting-journals-transcript.trycloudflare.com",
   "provider_path": "subscriptions/japan-live-provider.yaml",
   "stable_subscription_path": "subscriptions/japan-rolling.yaml"
 }
