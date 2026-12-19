@@ -1,7 +1,20 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 50446269785
+# Current verified generation: 50477546178
 # The previous generation is kept as a short overlap fallback.
 proxies:
+  - name: "🇯🇵 日本VPN-50477546178"
+    type: vless
+    server: applicant-soc-rich-faced.trycloudflare.com
+    port: 443
+    uuid: c61f935b-dc02-4d2b-bb87-3e3ce7dfe2aa
+    network: ws
+    tls: true
+    udp: true
+    servername: applicant-soc-rich-faced.trycloudflare.com
+    ws-opts:
+      path: /ws
+      headers:
+        Host: applicant-soc-rich-faced.trycloudflare.com
   - name: "🇯🇵 日本VPN-50446269785"
     type: vless
     server: england-use-specialized-accessories.trycloudflare.com
@@ -15,16 +28,3 @@ proxies:
       path: /ws
       headers:
         Host: england-use-specialized-accessories.trycloudflare.com
-  - name: "🇯🇵 日本VPN-50411811042"
-    type: vless
-    server: bacteria-rapid-santa-organic.trycloudflare.com
-    port: 443
-    uuid: edc4e1d0-7c2c-4736-9446-e7e1eb37bc8c
-    network: ws
-    tls: true
-    udp: true
-    servername: bacteria-rapid-santa-organic.trycloudflare.com
-    ws-opts:
-      path: /ws
-      headers:
-        Host: bacteria-rapid-santa-organic.trycloudflare.com
