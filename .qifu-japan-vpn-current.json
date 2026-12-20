@@ -1,8 +1,7 @@
 {
   "ready": false,
-  "status": "failed",
-  "stage": "select-native-tcp443-jp",
-  "run_id": "50668386956",
-  "updated_at": "2026-12-20T19:16:48.063756Z",
-  "message": "exit=1; line=52"
+  "status": "starting",
+  "stage": "probe-tun",
+  "run_id": "50694721051",
+  "message": "Checking GitHub runner TUN support"
 }
