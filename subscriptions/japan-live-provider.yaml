@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 50582809710
+# Current verified generation: 50615038566
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-50582809710"
+  - name: "🇯🇵 日本VPN-50615038566"
     type: vless
-    server: log-covering-ireland-workplace.trycloudflare.com
+    server: harbour-persons-estates-star.trycloudflare.com
     port: 443
-    uuid: 36dcd43a-c3a0-478a-bc25-30a1bb007792
+    uuid: 87934c1c-6bf2-4051-9356-478b69d305e5
     network: ws
     tls: true
     udp: true
-    servername: log-covering-ireland-workplace.trycloudflare.com
+    servername: harbour-persons-estates-star.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: log-covering-ireland-workplace.trycloudflare.com
+        Host: harbour-persons-estates-star.trycloudflare.com
