@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 50694721051
+# Current verified generation: 50735022279
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-50694721051"
+  - name: "🇯🇵 日本VPN-50735022279"
     type: vless
-    server: know-graphical-pharmaceuticals-car.trycloudflare.com
+    server: reservoir-may-ctrl-sacrifice.trycloudflare.com
     port: 443
-    uuid: fb5537a5-3b08-469b-8f87-47e42e256464
+    uuid: c9f21b0f-6192-44fc-bba4-f4c08c822275
     network: ws
     tls: true
     udp: true
-    servername: know-graphical-pharmaceuticals-car.trycloudflare.com
+    servername: reservoir-may-ctrl-sacrifice.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: know-graphical-pharmaceuticals-car.trycloudflare.com
+        Host: reservoir-may-ctrl-sacrifice.trycloudflare.com
