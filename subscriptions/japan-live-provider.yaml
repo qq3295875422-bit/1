@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 50884165247
+# Current verified generation: 50950530079
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-50884165247"
+  - name: "🇯🇵 日本VPN-50950530079"
     type: vless
-    server: rats-boulder-trustee-memphis.trycloudflare.com
+    server: pushed-everywhere-injuries-assumed.trycloudflare.com
     port: 443
-    uuid: 283b1fe3-41cf-4521-9d9f-49e0573ddcaa
+    uuid: 189c734d-f208-4834-8d15-f439c74203f3
     network: ws
     tls: true
     udp: true
-    servername: rats-boulder-trustee-memphis.trycloudflare.com
+    servername: pushed-everywhere-injuries-assumed.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: rats-boulder-trustee-memphis.trycloudflare.com
+        Host: pushed-everywhere-injuries-assumed.trycloudflare.com
