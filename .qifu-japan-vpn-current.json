@@ -1,8 +1,8 @@
 {
   "ready": false,
   "status": "starting",
-  "stage": "select-native-tcp443-jp",
+  "stage": "connect-japan-exit",
   "run_id": "51059144270",
-  "updated_at": "2026-12-22T12:37:20.654555Z",
-  "message": "Selecting native Japan TCP 443 configs"
+  "updated_at": "2026-12-22T12:37:24.511175Z",
+  "message": "Connecting native Japan TCP 443 exit and verifying JP"
 }
