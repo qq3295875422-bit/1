@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 51260171895
+# Current verified generation: 51470867075
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-51260171895"
+  - name: "🇯🇵 日本VPN-51470867075"
     type: vless
-    server: elephant-termination-educated-douglas.trycloudflare.com
+    server: eyed-extract-dialogue-struct.trycloudflare.com
     port: 443
-    uuid: 3276a507-6720-4a1d-82a9-75860ab7e405
+    uuid: f4e0aa62-3f5a-4996-98f5-13a401e4097b
     network: ws
     tls: true
     udp: true
-    servername: elephant-termination-educated-douglas.trycloudflare.com
+    servername: eyed-extract-dialogue-struct.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: elephant-termination-educated-douglas.trycloudflare.com
+        Host: eyed-extract-dialogue-struct.trycloudflare.com
