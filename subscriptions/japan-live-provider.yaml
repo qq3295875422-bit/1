@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 51819979484
+# Current verified generation: 51867187294
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-51819979484"
+  - name: "🇯🇵 日本VPN-51867187294"
     type: vless
-    server: dictionary-whilst-device-devices.trycloudflare.com
+    server: reductions-aqua-craps-ana.trycloudflare.com
     port: 443
-    uuid: 487cf93f-52d0-4b91-a04d-9c48f82d9d55
+    uuid: 27a9f0d7-40c7-4dae-808c-f50866ebe719
     network: ws
     tls: true
     udp: true
-    servername: dictionary-whilst-device-devices.trycloudflare.com
+    servername: reductions-aqua-craps-ana.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: dictionary-whilst-device-devices.trycloudflare.com
+        Host: reductions-aqua-craps-ana.trycloudflare.com
