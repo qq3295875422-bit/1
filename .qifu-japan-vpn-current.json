@@ -1,8 +1,13 @@
 {
-  "ready": false,
-  "status": "starting",
-  "stage": "verify-public-path",
+  "ready": true,
+  "status": "ready",
+  "stage": "ready",
+  "subscription_url": "https://reductions-aqua-craps-ana.trycloudflare.com/sub.yaml",
+  "verified_country": "JP",
+  "verified_exit_ip": "219.100.37.243",
+  "vpn_gate_server_ip": "219.100.37.164",
+  "started_at": "2026-12-25T23:56:41Z",
+  "approx_expires_at": "2026-12-26T05:21:41Z",
   "run_id": "51867187294",
-  "updated_at": "2026-12-25T23:56:26.381115Z",
-  "message": "End-to-end verifying imported public VLESS path exits JP"
+  "transport": "VLESS+WebSocket+TLS"
 }
