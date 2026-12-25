@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 51583959142
+# Current verified generation: 51734824084
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-51583959142"
+  - name: "🇯🇵 日本VPN-51734824084"
     type: vless
-    server: leading-img-continue-sciences.trycloudflare.com
+    server: grand-legacy-conferences-predict.trycloudflare.com
     port: 443
-    uuid: 52fef978-846f-4e32-b597-a6c8ae5d6e3d
+    uuid: 3fa37a6d-2089-4300-93e2-8170c18af0c7
     network: ws
     tls: true
     udp: true
-    servername: leading-img-continue-sciences.trycloudflare.com
+    servername: grand-legacy-conferences-predict.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: leading-img-continue-sciences.trycloudflare.com
+        Host: grand-legacy-conferences-predict.trycloudflare.com
