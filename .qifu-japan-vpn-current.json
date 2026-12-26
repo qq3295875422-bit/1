@@ -1,8 +1,8 @@
 {
   "ready": false,
   "status": "starting",
-  "stage": "connect-japan-exit",
+  "stage": "fix-dns",
   "run_id": "51974047633",
-  "updated_at": "2026-12-26T16:18:10.856260Z",
-  "message": "Connecting native Japan TCP 443 exit and verifying JP"
+  "updated_at": "2026-12-26T16:20:32.913393Z",
+  "message": "JP exit verified; switching runner to public DNS"
 }
