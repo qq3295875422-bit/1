@@ -1,8 +1,13 @@
 {
-  "ready": false,
-  "status": "starting",
-  "stage": "verify-public-path",
+  "ready": true,
+  "status": "ready",
+  "stage": "ready",
+  "subscription_url": "https://item-manhattan-quarter-sleep.trycloudflare.com/sub.yaml",
+  "verified_country": "JP",
+  "verified_exit_ip": "219.100.37.239",
+  "vpn_gate_server_ip": "219.100.37.107",
+  "started_at": "2026-12-27T23:47:01Z",
+  "approx_expires_at": "2026-12-28T05:12:01Z",
   "run_id": "52190099819",
-  "updated_at": "2026-12-27T23:46:43.206887Z",
-  "message": "End-to-end verifying imported public VLESS path exits JP"
+  "transport": "VLESS+WebSocket+TLS"
 }
