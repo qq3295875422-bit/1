@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 52141093268
+# Current verified generation: 52190099819
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-52141093268"
+  - name: "🇯🇵 日本VPN-52190099819"
     type: vless
-    server: peaceful-sharing-process-fireplace.trycloudflare.com
+    server: item-manhattan-quarter-sleep.trycloudflare.com
     port: 443
-    uuid: faf1b00a-d881-4f53-86dc-eb097351bbdf
+    uuid: 5d38b89e-619e-4516-8968-f53994eabc84
     network: ws
     tls: true
     udp: true
-    servername: peaceful-sharing-process-fireplace.trycloudflare.com
+    servername: item-manhattan-quarter-sleep.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: peaceful-sharing-process-fireplace.trycloudflare.com
+        Host: item-manhattan-quarter-sleep.trycloudflare.com
