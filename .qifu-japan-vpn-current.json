@@ -1,8 +1,13 @@
 {
-  "ready": false,
-  "status": "starting",
-  "stage": "verify-public-path",
+  "ready": true,
+  "status": "ready",
+  "stage": "ready",
+  "subscription_url": "https://involves-days-citysearch-ecology.trycloudflare.com/sub.yaml",
+  "verified_country": "JP",
+  "verified_exit_ip": "219.100.37.244",
+  "vpn_gate_server_ip": "219.100.37.186",
+  "started_at": "2026-12-27T05:35:30Z",
+  "approx_expires_at": "2026-12-27T11:00:30Z",
   "run_id": "52063423336",
-  "updated_at": "2026-12-27T05:35:09.576744Z",
-  "message": "End-to-end verifying imported public VLESS path exits JP"
+  "transport": "VLESS+WebSocket+TLS"
 }
