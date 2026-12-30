@@ -1,8 +1,8 @@
 {
   "ready": false,
-  "status": "starting",
+  "status": "failed",
   "stage": "wait-public-dns",
   "run_id": "52841690116",
-  "updated_at": "2026-12-30T21:17:56.992676Z",
-  "message": "Waiting for new trycloudflare hostname to resolve globally"
+  "updated_at": "2026-12-30T21:20:41.417450Z",
+  "message": "exit=1; line=163"
 }
