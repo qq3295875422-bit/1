@@ -1,8 +1,13 @@
 {
-  "ready": false,
-  "status": "starting",
-  "stage": "verify-public-path",
+  "ready": true,
+  "status": "ready",
+  "stage": "ready",
+  "subscription_url": "https://bangkok-entirely-restore-premises.trycloudflare.com/sub.yaml",
+  "verified_country": "JP",
+  "verified_exit_ip": "219.100.37.246",
+  "vpn_gate_server_ip": "219.100.37.212",
+  "started_at": "2026-12-31T17:53:01Z",
+  "approx_expires_at": "2026-12-31T23:18:01Z",
   "run_id": "53011735542",
-  "updated_at": "2026-12-31T17:52:23.226377Z",
-  "message": "End-to-end verifying imported public VLESS path exits JP"
+  "transport": "VLESS+WebSocket+TLS"
 }
