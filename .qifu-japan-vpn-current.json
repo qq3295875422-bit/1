@@ -1,13 +1,7 @@
 {
-  "ready": true,
-  "status": "ready",
-  "stage": "ready",
-  "subscription_url": "https://especially-enforcement-drinking-stake.trycloudflare.com/sub.yaml",
-  "verified_country": "JP",
-  "verified_exit_ip": "219.100.37.246",
-  "vpn_gate_server_ip": "219.100.37.212",
-  "started_at": "2027-01-01T13:39:00Z",
-  "approx_expires_at": "2027-01-01T19:04:00Z",
-  "run_id": "53145838682",
-  "transport": "VLESS+WebSocket+TLS"
+  "ready": false,
+  "status": "starting",
+  "stage": "probe-tun",
+  "run_id": "53203725734",
+  "message": "Checking GitHub runner TUN support"
 }
