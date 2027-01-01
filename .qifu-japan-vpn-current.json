@@ -1,13 +1,7 @@
 {
-  "ready": true,
-  "status": "ready",
-  "stage": "ready",
-  "subscription_url": "https://bangkok-entirely-restore-premises.trycloudflare.com/sub.yaml",
-  "verified_country": "JP",
-  "verified_exit_ip": "219.100.37.246",
-  "vpn_gate_server_ip": "219.100.37.212",
-  "started_at": "2026-12-31T17:53:01Z",
-  "approx_expires_at": "2026-12-31T23:18:01Z",
-  "run_id": "53011735542",
-  "transport": "VLESS+WebSocket+TLS"
+  "ready": false,
+  "status": "starting",
+  "stage": "probe-tun",
+  "run_id": "53068435910",
+  "message": "Checking GitHub runner TUN support"
 }
