@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 53011735542
+# Current verified generation: 53145838682
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-53011735542"
+  - name: "🇯🇵 日本VPN-53145838682"
     type: vless
-    server: bangkok-entirely-restore-premises.trycloudflare.com
+    server: especially-enforcement-drinking-stake.trycloudflare.com
     port: 443
-    uuid: 341c5678-77b6-4ba4-9ad8-ed5f40f3c5d8
+    uuid: 945d3655-6b67-4af0-9196-d68bb66e8953
     network: ws
     tls: true
     udp: true
-    servername: bangkok-entirely-restore-premises.trycloudflare.com
+    servername: especially-enforcement-drinking-stake.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: bangkok-entirely-restore-premises.trycloudflare.com
+        Host: especially-enforcement-drinking-stake.trycloudflare.com
