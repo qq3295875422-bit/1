@@ -1,17 +1,17 @@
 # Qifu rolling Japan VPN provider
-# Current verified generation: 53203725734
+# Current verified generation: 53257033734
 # The previous generation is kept as a short overlap fallback.
 proxies:
-  - name: "🇯🇵 日本VPN-53203725734"
+  - name: "🇯🇵 日本VPN-53257033734"
     type: vless
-    server: kind-mountains-reserved-carnival.trycloudflare.com
+    server: trust-bearing-initial-clinics.trycloudflare.com
     port: 443
-    uuid: 67cffc16-4973-4a6b-9a8d-dcd11f3ba7aa
+    uuid: 5fd64f12-8902-4bc6-9cca-d1989750c291
     network: ws
     tls: true
     udp: true
-    servername: kind-mountains-reserved-carnival.trycloudflare.com
+    servername: trust-bearing-initial-clinics.trycloudflare.com
     ws-opts:
       path: /ws
       headers:
-        Host: kind-mountains-reserved-carnival.trycloudflare.com
+        Host: trust-bearing-initial-clinics.trycloudflare.com
