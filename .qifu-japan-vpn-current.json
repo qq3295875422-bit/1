@@ -1,8 +1,13 @@
 {
-  "ready": false,
-  "status": "starting",
-  "stage": "verify-public-path",
+  "ready": true,
+  "status": "ready",
+  "stage": "ready",
+  "subscription_url": "https://trust-bearing-initial-clinics.trycloudflare.com/sub.yaml",
+  "verified_country": "JP",
+  "verified_exit_ip": "219.100.37.244",
+  "vpn_gate_server_ip": "219.100.37.187",
+  "started_at": "2027-01-02T05:58:43Z",
+  "approx_expires_at": "2027-01-02T11:23:43Z",
   "run_id": "53257033734",
-  "updated_at": "2027-01-02T05:58:22.887797Z",
-  "message": "End-to-end verifying imported public VLESS path exits JP"
+  "transport": "VLESS+WebSocket+TLS"
 }
